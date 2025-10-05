@@ -1,0 +1,9 @@
+# Node.js
+node_modules/
+npm-debug.log
+
+# Base SQLite
+backend/fleet.db
+
+# Environnement (si tu as des secrets ou variables locales)
+.env
